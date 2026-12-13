@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-11)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`b53a44f`](https://github.com/stdlib-js/stdlib/commit/b53a44f8c5fd53829bef086cf08fe32bbb8e6905) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dmeanstdev` [(#17430)](https://github.com/stdlib-js/stdlib/pull/17430) _(by yashkakkar3, Athan Reines)_
 -   [`9530cda`](https://github.com/stdlib-js/stdlib/commit/9530cdad917c5c7313bc2ea93bc841f401b31fd9) - **chore:** update keywords [(#14760)](https://github.com/stdlib-js/stdlib/pull/14760) _(by Philipp Burckhardt)_
 -   [`8e32423`](https://github.com/stdlib-js/stdlib/commit/8e32423156316049de0700cfcb4d3da2b173f008) - **refactor:** align TypeScript declarations across stats packages [(#12512)](https://github.com/stdlib-js/stdlib/pull/12512) _(by Philipp Burckhardt)_
 -   [`ddc2020`](https://github.com/stdlib-js/stdlib/commit/ddc2020894f672547e4101425bf5f609dcabf634) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
@@ -26,10 +27,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   yashkakkar3
 
 </section>
 
