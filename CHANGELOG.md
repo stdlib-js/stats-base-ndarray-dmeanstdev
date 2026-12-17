@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-13)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`cbbbcd9`](https://github.com/stdlib-js/stdlib/commit/cbbbcd95b041aaccb01ec55524fc82bee4b9e6c2) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`c8ccac5`](https://github.com/stdlib-js/stdlib/commit/c8ccac5c8d043c245dd93959dbb098cde476a113) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`b53a44f`](https://github.com/stdlib-js/stdlib/commit/b53a44f8c5fd53829bef086cf08fe32bbb8e6905) - **docs:** use `Float64Tensor0D` in `stats/base/ndarray/dmeanstdev` [(#17430)](https://github.com/stdlib-js/stdlib/pull/17430) _(by yashkakkar3, Athan Reines)_
 -   [`9530cda`](https://github.com/stdlib-js/stdlib/commit/9530cdad917c5c7313bc2ea93bc841f401b31fd9) - **chore:** update keywords [(#14760)](https://github.com/stdlib-js/stdlib/pull/14760) _(by Philipp Burckhardt)_
 -   [`8e32423`](https://github.com/stdlib-js/stdlib/commit/8e32423156316049de0700cfcb4d3da2b173f008) - **refactor:** align TypeScript declarations across stats packages [(#12512)](https://github.com/stdlib-js/stdlib/pull/12512) _(by Philipp Burckhardt)_
