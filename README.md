@@ -46,7 +46,7 @@ The population [standard deviation][standard-deviation] of a finite size populat
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\sigma = \sqrt{\frac{1}{N} \sum_{i=0}^{N-1} (x_i - \mu)^2}" data-equation="eq:population_standard_deviation">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@fc1d35912f15aaa6bfb58aadc07a842b1239c98c/lib/node_modules/@stdlib/stats/strided/dmeanstdev/docs/img/equation_population_standard_deviation.svg" alt="Equation for the population standard deviation.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@c8ccac5c8d043c245dd93959dbb098cde476a113/lib/node_modules/@stdlib/stats/base/ndarray/dmeanstdev/docs/img/equation_population_standard_deviation.svg" alt="Equation for the population standard deviation.">
     <br>
 </div> -->
 
@@ -61,7 +61,7 @@ where the population mean is given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\mu = \frac{1}{N} \sum_{i=0}^{N-1} x_i" data-equation="eq:population_mean">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@fc1d35912f15aaa6bfb58aadc07a842b1239c98c/lib/node_modules/@stdlib/stats/strided/dmeanstdev/docs/img/equation_population_mean.svg" alt="Equation for the population mean.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@c8ccac5c8d043c245dd93959dbb098cde476a113/lib/node_modules/@stdlib/stats/base/ndarray/dmeanstdev/docs/img/equation_population_mean.svg" alt="Equation for the population mean.">
     <br>
 </div> -->
 
@@ -76,7 +76,7 @@ s = \sqrt{\frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x})^2}
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="s = \sqrt{\frac{1}{n-1} \sum_{i=0}^{n-1} (x_i - \bar{x})^2}" data-equation="eq:corrected_sample_standard_deviation">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@fc1d35912f15aaa6bfb58aadc07a842b1239c98c/lib/node_modules/@stdlib/stats/strided/dmeanstdev/docs/img/equation_corrected_sample_standard_deviation.svg" alt="Equation for computing a corrected sample standard deviation.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@c8ccac5c8d043c245dd93959dbb098cde476a113/lib/node_modules/@stdlib/stats/base/ndarray/dmeanstdev/docs/img/equation_corrected_sample_standard_deviation.svg" alt="Equation for computing a corrected sample standard deviation.">
     <br>
 </div> -->
 
@@ -91,7 +91,7 @@ where the sample mean is given by
 ```
 
 <!-- <div class="equation" align="center" data-raw-text="\bar{x} = \frac{1}{n} \sum_{i=0}^{n-1} x_i" data-equation="eq:sample_mean">
-    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@fc1d35912f15aaa6bfb58aadc07a842b1239c98c/lib/node_modules/@stdlib/stats/strided/dmeanstdev/docs/img/equation_sample_mean.svg" alt="Equation for the sample mean.">
+    <img src="https://cdn.jsdelivr.net/gh/stdlib-js/stdlib@c8ccac5c8d043c245dd93959dbb098cde476a113/lib/node_modules/@stdlib/stats/base/ndarray/dmeanstdev/docs/img/equation_sample_mean.svg" alt="Equation for the sample mean.">
     <br>
 </div> -->
 
@@ -103,14 +103,32 @@ The use of the term `n-1` is commonly referred to as Bessel's correction. Note, 
 
 <!-- /.intro -->
 
+<section class="installation">
 
+## Installation
+
+```bash
+npm install @stdlib/stats-base-ndarray-dmeanstdev
+```
+
+Alternatively,
+
+-   To load the package in a website via a `script` tag without installation and bundlers, use the [ES Module][es-module] available on the [`esm`][esm-url] branch (see [README][esm-readme]).
+-   If you are using Deno, visit the [`deno`][deno-url] branch (see [README][deno-readme] for usage intructions).
+-   For use in Observable, or in browser/node environments, use the [Universal Module Definition (UMD)][umd] build available on the [`umd`][umd-url] branch (see [README][umd-readme]).
+
+The [branches.md][branches-url] file summarizes the available branches and displays a diagram illustrating their relationships.
+
+To view installation and usage instructions specific to each branch build, be sure to explicitly navigate to the respective README files on each branch, as linked to above.
+
+</section>
 
 <section class="usage">
 
 ## Usage
 
 ```javascript
-import dmeanstdev from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray-dmeanstdev@deno/mod.js';
+var dmeanstdev = require( '@stdlib/stats-base-ndarray-dmeanstdev' );
 ```
 
 #### dmeanstdev( arrays )
@@ -118,8 +136,8 @@ import dmeanstdev from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray
 Computes the [arithmetic mean][arithmetic-mean] and [standard deviation][standard-deviation] of a one-dimensional double-precision floating-point ndarray.
 
 ```javascript
-import Float64Vector from 'https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-vector-float64@deno/mod.js';
-import Float64Tensor0D from 'https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-tensor0d-float64@deno/mod.js';
+var Float64Vector = require( '@stdlib/ndarray-vector-float64' );
+var Float64Tensor0D = require( '@stdlib/ndarray-tensor0d-float64' );
 
 var x = new Float64Vector( [ 1.0, 3.0, 4.0, 2.0 ] );
 var out = new Float64Vector( 2 );
@@ -160,11 +178,11 @@ The function has the following parameters:
 <!-- eslint no-undef: "error" -->
 
 ```javascript
-import discreteUniform from 'https://cdn.jsdelivr.net/gh/stdlib-js/random-discrete-uniform@deno/mod.js';
-import Float64Vector from 'https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-vector-float64@deno/mod.js';
-import Float64Tensor0D from 'https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-tensor0d-float64@deno/mod.js';
-import ndarray2array from 'https://cdn.jsdelivr.net/gh/stdlib-js/ndarray-to-array@deno/mod.js';
-import dmeanstdev from 'https://cdn.jsdelivr.net/gh/stdlib-js/stats-base-ndarray-dmeanstdev@deno/mod.js';
+var discreteUniform = require( '@stdlib/random-discrete-uniform' );
+var Float64Vector = require( '@stdlib/ndarray-vector-float64' );
+var Float64Tensor0D = require( '@stdlib/ndarray-tensor0d-float64' );
+var ndarray2array = require( '@stdlib/ndarray-to-array' );
+var dmeanstdev = require( '@stdlib/stats-base-ndarray-dmeanstdev' );
 
 var opts = {
     'dtype': 'float64'
@@ -201,7 +219,7 @@ console.log( ndarray2array( v ) );
 
 ## Notice
 
-This package is part of [stdlib][stdlib], a standard library with an emphasis on numerical and scientific computing. The library provides a collection of robust, high performance libraries for mathematics, statistics, streams, utilities, and more.
+This package is part of [stdlib][stdlib], a standard library for JavaScript and Node.js, with an emphasis on numerical and scientific computing. The library provides a collection of robust, high performance libraries for mathematics, statistics, streams, utilities, and more.
 
 For more information on the project, filing bug reports and feature requests, and guidance on how to develop [stdlib][stdlib], see the main project [repository][stdlib].
 
